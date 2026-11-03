@@ -6,6 +6,7 @@
 
 ## 仓库导览
 本仓库包含README，LISCENCE，以及src和test，其中src是MikeDsr的项目源码文件，test是junit测试文件。项目树结构如下：
+```text
 OOpre/
 ├── src/
 │   ├── MainClass.java
@@ -38,6 +39,7 @@ OOpre/
     ├── AidTest.java
     ├── LexerTest.java
     └── ParserTest.java
+```
 
 ## 最终完整题面
 
@@ -93,9 +95,7 @@ OOpre/
 玩家可对另一名存活玩家发动物理攻击（不能打自己）。
 
 **伤害公式**：
-\[
- D = \lceil (a + d) \cdot \min(1, 1 - \min(0.8, \max(0.008v, 0.04v - 0.02d))) \rceil 
-\]
+$$D = \lceil (a + d) \cdot \min(1, 1 - \min(0.8, \max(0.008v, 0.04v - 0.02d))) \rceil$$
 *   \(a\)：攻击者的 `baseAttackDamage`。
 *   \(d\)：攻击者主手物品提供的增伤（若主手是剑则为剑的属性值，否则为 0）。
 *   \(v\)：被攻击者四个装备栏的护甲值（主属性）之和。
@@ -116,9 +116,9 @@ OOpre/
 
 #### 2. 援助触发 (半血事件)
 当玩家 A 受到伤害，体力发生变化后，**若满足以下所有条件**，触发全服广播援助：
-1.  A 仍然存活（新体力 \(> 0\)）。
-2.  旧体力 \(> \text{maxHitPoint} / 2\)。
-3.  新体力 \(\le \text{maxHitPoint} / 2\)。
+1. A 仍然存活（新体力 `> 0`）。
+2. 旧体力 `> maxHitPoint / 2`。
+3. 新体力 `<= maxHitPoint / 2`。
 
 #### 3. 援助执行顺序与规则
 当触发援助事件时，所有能够援助 A 的玩家，**严格按照玩家添加顺序**依次尝试：
