@@ -4,8 +4,12 @@
 ## 作业形式
 2026年北航面向对象先导课由七次课下作业和一次课上纸质测试组成，其中课下作业部分第一次和第四次是java代码bug修复，其他均为一个小游戏项目的迭代开发。
 
+## 可视化游戏
+以最终版作业代码为游戏引擎，制作的回合制小游戏，支持对局、联机
+https://mikedsr.github.io/OOpre_Game/
+
 ## 仓库导览
-本仓库包含README，LISCENCE，以及src和test，其中src是MikeDsr的项目源码文件，test是junit测试文件。项目树结构如下：
+本仓库包含README，LICENSE，以及src和test，其中src是MikeDsr的项目源码文件，test是junit测试文件。项目树结构如下：
 ```text
 OOpre/
 ├── src/
